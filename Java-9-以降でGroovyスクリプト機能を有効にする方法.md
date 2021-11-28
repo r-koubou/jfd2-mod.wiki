@@ -4,7 +4,9 @@
 
 Java 9 以降、セキュリティ(Jigsaw)の関係上、以下のオプションをコマンドラインオプションに指定する必要がある。
 
-`--add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED`
+```bash
+--add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+```
 
 ### 例
 
